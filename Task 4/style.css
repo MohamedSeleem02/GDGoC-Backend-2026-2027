@@ -1,0 +1,103 @@
+/* ===== 1. Basic Selectors ===== */
+
+/* Universal selector */
+* {
+    font-family: Arial, sans-serif;
+    margin: 6px;
+}
+
+/* Grouping selector */
+h1, h4 {
+    color: white;
+    background-color: #333333;
+    padding: 8px;
+}
+
+/* Element selector */
+p {
+    color: navy;
+    background-color: #e3f2fd;
+    padding: 6px;
+}
+
+/* Class selector */
+.highlight {
+    color: white;
+    background-color: #e91e63;
+}
+
+/* ID selector */
+#special {
+    color: black;
+    background-color: #ffeb3b;
+}
+
+/* ===== 2. Child Combinator ( > ) ===== */
+
+/* all direct children of the parent */
+.parent > * {
+    border: 2px solid purple;
+    padding: 6px;
+}
+
+/* only direct p children */
+.parent > p {
+    color: white;
+    background-color: #ff9800;
+}
+
+/* direct div children */
+.parent > div {
+    color: white;
+    background-color: #4caf50;
+}
+
+/* ===== 3. Adjacent Sibling Combinator ( + ) ===== */
+
+/* first p immediately after an h2 */
+.adjacent h2 + p {
+    color: white;
+    background-color: #9c27b0;
+}
+
+/* div immediately after another div */
+.adjacent div + div {
+    color: white;
+    background-color: #009688;
+    padding: 6px;
+}
+
+/* ===== 4. General Sibling Combinator ( ~ ) ===== */
+
+/* all p elements after an h2 */
+.general h2 ~ p {
+    color: white;
+    background-color: #3f51b5;
+}
+
+/* all div siblings after a specific div */
+#start ~ div {
+    color: black;
+    background-color: #cddc39;
+    padding: 6px;
+}
+
+/* all span elements after an h3 */
+.general h3 ~ span {
+    color: white;
+    background-color: #f44336;
+    padding: 6px;
+    display: inline-block;
+}
+
+/* ===== 5. Child Pseudo-Classes ===== */
+
+.list p:first-child {
+    color: white;
+    background-color: #2e7d32;
+}
+
+.list p:last-child {
+    color: white;
+    background-color: #c62828;
+}
