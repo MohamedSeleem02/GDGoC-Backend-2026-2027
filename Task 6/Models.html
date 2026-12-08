@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maybach | Models</title>
+    <link rel="icon" type="image/svg" href="./img/MB-star_n_2D_3Cweb.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Montserrat:wght@400;500;600&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="models.css" />
+</head>
+<body>
+
+    <nav class="navbar navbar-translucent md:navbar-expand" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <img src="./img/maybach-logo.svg" class="navbar-logo" alt="Maybach logo">Maybach</a>
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="Models.html">Models</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="survey.html">Survey</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="lineup">
+        <p class="lineup-label">LINEUP</p>
+
+        <section class="slide active">
+            <h1 class="model-name">S 680</h1>
+            <img class="car" src="./img/s680.png" alt="Mercedes-Maybach S 680 4MATIC">
+            <h2 class="car-title">Mercedes-Maybach S 680 4MATIC</h2>
+            <p class="car-price">Starting at $247,450<sup>*</sup></p>
+            <div class="specs">
+                <div class="spec">
+                    <span class="spec-label">Acceleration 0-60 mph</span>
+                    <span class="spec-value">4.3 sec**</span>
+                </div>
+                <div class="spec-divider"></div>
+                <div class="spec">
+                    <span class="spec-label">Net torque @ 2,000-4,000 rpm</span>
+                    <span class="spec-value">664 lb-ft</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="slide">
+            <h1 class="model-name">S 580</h1>
+            <img class="car" src="./img/s580.png" alt="Mercedes-Maybach S 580 4MATIC">
+            <h2 class="car-title">Mercedes-Maybach S 580 4MATIC</h2>
+            <p class="car-price">Starting at $210,200<sup>*</sup></p>
+            <div class="specs">
+                <div class="spec">
+                    <span class="spec-label">Acceleration 0-60 mph</span>
+                    <span class="spec-value">4.3 sec**</span>
+                </div>
+                <div class="spec-divider"></div>
+                <div class="spec">
+                    <span class="spec-label">Net torque @ 2,500-4,500 rpm</span>
+                    <span class="spec-value">533 lb-ft</span>
+                </div>
+            </div>
+        </section>
+
+        <button class="arrow arrow-prev" id="prev" aria-label="Previous model">&#8249;</button>
+        <button class="arrow arrow-next" id="next" aria-label="Next model">&#8250;</button>
+    </main>
+
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        let current = 0;
+
+        function show(index) {
+            slides[current].classList.remove('active');
+            current = (index + slides.length) % slides.length;
+            slides[current].classList.add('active');
+        }
+
+        document.getElementById('prev').addEventListener('click', () => show(current - 1));
+        document.getElementById('next').addEventListener('click', () => show(current + 1));
+    </script>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+</body>
+</html>

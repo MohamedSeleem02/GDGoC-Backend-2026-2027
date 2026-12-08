@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maybach | Survey</title>
+    <link rel="icon" type="image/svg" href="./img/MB-star_n_2D_3Cweb.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Montserrat:wght@400;500;600&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="survey.css" />
+</head>
+<body>
+
+    <nav class="navbar navbar-translucent md:navbar-expand" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <img src="./img/maybach-logo.svg" class="navbar-logo" alt="Maybach logo">
+                Maybach
+            </a>
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="Models.html">Models</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="survey.html">Survey</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="survey">
+        <h1>Tell us what you think</h1>
+        <p class="survey-intro">A short survey about the Maybach lineup. It takes less than a minute.</p>
+
+        <form id="survey-form" class="survey-form">
+
+            <div class="field">
+                <label for="name" class="field-label">Full name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="field">
+                <label for="email" class="field-label">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <fieldset class="field">
+                <legend class="field-label">Which model interests you most?</legend>
+                <div class="choices">
+                    <label class="choice"><input type="radio" name="model" value="S 680" required> S 680</label>
+                    <label class="choice"><input type="radio" name="model" value="S 580"> S 580</label>
+                </div>
+            </fieldset>
+
+            <fieldset class="field">
+                <legend class="field-label">How would you rate the design?</legend>
+                <div class="rating">
+                    <label><input type="radio" name="rating" value="1" required><span>1</span></label>
+                    <label><input type="radio" name="rating" value="2"><span>2</span></label>
+                    <label><input type="radio" name="rating" value="3"><span>3</span></label>
+                    <label><input type="radio" name="rating" value="4"><span>4</span></label>
+                    <label><input type="radio" name="rating" value="5"><span>5</span></label>
+                </div>
+                <div class="rating-hint"><span>Poor</span><span>Excellent</span></div>
+            </fieldset>
+
+            <fieldset class="field">
+                <legend class="field-label">What matters most to you? (choose any)</legend>
+                <div class="choices">
+                    <label class="choice"><input type="checkbox" name="priority" value="Design"> Design</label>
+                    <label class="choice"><input type="checkbox" name="priority" value="Performance"> Performance</label>
+                    <label class="choice"><input type="checkbox" name="priority" value="Comfort"> Comfort</label>
+                    <label class="choice"><input type="checkbox" name="priority" value="Technology"> Technology</label>
+                    <label class="choice"><input type="checkbox" name="priority" value="Price"> Price</label>
+                </div>
+            </fieldset>
+
+            <div class="field">
+                <label for="comments" class="field-label">Any comments?</label>
+                <textarea id="comments" name="comments" rows="4"></textarea>
+            </div>
+
+            <button type="submit" class="btn-outline">Submit</button>
+        </form>
+
+        <div id="thank-you" class="thank-you" hidden>
+            <h2>Thank you</h2>
+            <p>Your answers have been received.</p>
+            <a href="index.html" class="btn-outline">Back to home</a>
+        </div>
+    </main>
+
+    <script>
+        const form = document.getElementById('survey-form');
+        const thanks = document.getElementById('thank-you');
+
+        form.addEventListener('submit', (event) => {
+            event.preventDefault();
+            form.hidden = true;
+            document.querySelector('.survey-intro').hidden = true;
+            thanks.hidden = false;
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+</body>
+</html>
