@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Selectors & Combinators</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CSS Selectors &amp; Combinators</h1>
+
+    
+    <h4>1. Basic Selectors</h4>
+    <p>Element selector: this is a normal paragraph.</p>
+    <p class="highlight">Class selector: this paragraph has the class "highlight".</p>
+    <p id="special">ID selector: this paragraph has the id "special".</p>
+
+   
+    <h4>2. Child Combinator ( &gt; )</h4>
+    <div class="parent">
+        <p>Direct p child of the parent</p>
+        <div>Direct div child of the parent</div>
+        <span>Direct span child of the parent</span>
+        <div>
+            <p>Nested p (not a direct child of the parent)</p>
+        </div>
+    </div>
+
+    
+    <h4>3. Adjacent Sibling Combinator ( + )</h4>
+    <div class="adjacent">
+        <h2>Heading h2</h2>
+        <p>First p right after the h2 (selected)</p>
+        <p>Second p (not selected)</p>
+        <div>First div</div>
+        <div>Div right after another div (selected)</div>
+    </div>
+
+   
+    <h4>4. General Sibling Combinator ( ~ )</h4>
+    <div class="general">
+        <p>p before the h2 (not selected)</p>
+        <h2>Heading h2</h2>
+        <p>p after the h2 (selected)</p>
+        <p>Another p after the h2 (selected)</p>
+        <div id="start">Specific div (#start)</div>
+        <div>div after #start (selected)</div>
+        <div>Another div after #start (selected)</div>
+        <span>span before the h3 (not selected)</span>
+        <h3>Heading h3</h3>
+        <span>span after the h3 (selected)</span>
+        <span>Another span after the h3 (selected)</span>
+    </div>
+
+    
+    <h4>5. Child Pseudo-Classes</h4>
+    <div class="list">
+        <p>Child 1 (first-child)</p>
+        <p>Child 2</p>
+        <p>Child 3</p>
+        <p>Child 4</p>
+        <p>Child 5 (last-child)</p>
+    </div>
+
+</body>
+</html>

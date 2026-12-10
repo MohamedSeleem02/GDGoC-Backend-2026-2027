@@ -1,0 +1,91 @@
+
+* {
+    font-family: Arial, sans-serif;
+    margin: 6px;
+}
+
+
+h1, h4 {
+    color: white;
+    background-color: #333333;
+    padding: 8px;
+}
+
+
+p {
+    color: navy;
+    background-color: #e3f2fd;
+    padding: 6px;
+}
+
+
+.highlight {
+    color: white;
+    background-color: #e91e63;
+}
+
+
+#special {
+    color: black;
+    background-color: #ffeb3b;
+}
+
+
+
+
+.parent > * {
+    border: 2px solid purple;
+    padding: 6px;
+}
+
+
+.parent > p {
+    color: white;
+    background-color: #ff9800;
+}
+
+
+.parent > div {
+    color: white;
+    background-color: #4caf50;
+}
+
+.adjacent h2 + p {
+    color: white;
+    background-color: #9c27b0;
+}
+
+.adjacent div + div {
+    color: white;
+    background-color: #009688;
+    padding: 6px;
+}
+
+.general h2 ~ p {
+    color: white;
+    background-color: #3f51b5;
+}
+
+#start ~ div {
+    color: black;
+    background-color: #cddc39;
+    padding: 6px;
+}
+
+.general h3 ~ span {
+    color: white;
+    background-color: #f44336;
+    padding: 6px;
+    display: inline-block;
+}
+
+
+.list p:first-child {
+    color: white;
+    background-color: #2e7d32;
+}
+
+.list p:last-child {
+    color: white;
+    background-color: #c62828;
+}

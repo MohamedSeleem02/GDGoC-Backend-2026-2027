@@ -1,0 +1,151 @@
+
+.lineup {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 110px 0 40px;
+  overflow: hidden;
+  color: #000;
+  background: url('./img/DWP2-BACKPLATE.webp') center / cover no-repeat, #bda89c;
+}
+
+.lineup-label {
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+.slide {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.slide.active {
+  display: flex;
+}
+
+.model-name {
+  font-family: 'Instrument Serif', serif;
+  font-weight: 400;
+  font-size: 400px;
+  line-height: 360px;
+  letter-spacing: 0;
+  color: #6b5d56;
+  margin: 0;
+}
+
+.car {
+  width: 1060px;
+  max-width: 100%;
+  height: auto;
+  margin-top: -300px;
+}
+
+.car-title {
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 400;
+  font-size: 38px;
+  letter-spacing: 0;
+  margin: 30px 0 10px;
+}
+
+.car-price {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 22px;
+  margin: 0 0 30px;
+}
+
+.specs {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: 80px;
+}
+
+.spec {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-family: 'Source Sans 3', sans-serif;
+}
+
+.spec-label {
+  font-weight: 600;
+  font-size: 16px;
+  text-transform: uppercase;
+}
+
+.spec-value {
+  font-size: 24px;
+}
+
+.spec-divider {
+  width: 1px;
+  background: #000;
+}
+
+.arrow {
+  position: absolute;
+  bottom: 40px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 1px solid #000;
+  background: transparent;
+  color: #000;
+  font-size: 32px;
+  line-height: 32px;
+  padding: 0 0 4px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.arrow:hover {
+  background: #000;
+  color: #fff;
+}
+
+.arrow-prev {
+  left: 50px;
+}
+
+.arrow-next {
+  right: 50px;
+}
+
+@media (max-width: 1400px) {
+  .model-name {
+    font-size: 300px;
+    line-height: 270px;
+  }
+
+  .car {
+    width: 800px;
+  }
+}
+
+@media (max-width: 900px) {
+  .model-name {
+    font-size: 180px;
+    line-height: 160px;
+  }
+
+  .car {
+    width: 520px;
+    margin-top: -15px;
+  }
+
+  .car-title {
+    font-size: 28px;
+  }
+
+  .specs {
+    gap: 30px;
+  }
+}
